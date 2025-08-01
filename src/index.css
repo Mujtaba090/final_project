@@ -1,0 +1,177 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body,
+html {
+  height: 100%;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: url('/bg2.jpg') no-repeat center center fixed;
+  background-size: cover;
+  overflow-x: hidden;
+}
+
+.auth-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: url('/bg2.jpg') no-repeat center center fixed;
+  background-size: cover;
+  padding: 20px;
+}
+/* Auth.css */
+
+
+.auth-box {
+  background: white;
+  padding: 2.5rem 2rem;
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+}
+
+.auth-box h2 {
+  margin-bottom: 1.5rem;
+  color: #333;
+  font-size: 1.6rem;
+}
+
+.auth-box input[type="email"] {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+.auth-box input[type="email"]:focus {
+  border-color: #3b82f6;
+  outline: none;
+}
+
+.auth-box button {
+  width: 100%;
+  padding: 12px;
+  background-color: #3b82f6;
+  color: white;
+  font-size: 1rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.25s ease;
+}
+
+.auth-box button:hover:not(:disabled) {
+  background-color: #2563eb;
+}
+
+.auth-box button:disabled {
+  background-color: #93c5fd;
+  cursor: not-allowed;
+}
+
+.message {
+  margin-top: 1rem;
+  font-size: 0.95rem;
+  color: #1e293b;
+  background-color: #f1f5f9;
+  padding: 0.75rem;
+  border-radius: 8px;
+}
+
+.recipe-container {
+  max-width: 600px;
+  margin: 3rem auto;
+  padding: 2rem;
+  background: #82e4ae;
+  border-radius: 1.5rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', sans-serif;
+  transition: all 0.3s ease-in-out;
+}
+
+.recipe-title {
+  font-size: 1.8rem;
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #2e7d32;
+  font-weight: 600;
+}
+
+.recipe-textarea {
+  width: 100%;
+  min-height: 120px;
+  padding: 1rem;
+  border: 2px solid #ddd;
+  border-radius: 0.8rem;
+  font-size: 1rem;
+  resize: vertical;
+  transition: border 0.3s;
+}
+
+.recipe-textarea:focus {
+  outline: none;
+  border-color: #4caf50;
+  background: #f9fef9;
+}
+
+.recipe-error {
+  color: #d32f2f;
+  margin-top: 0.5rem;
+  font-weight: 500;
+  text-align: center;
+}
+
+.recipe-button {
+  display: block;
+  width: 100%;
+  margin-top: 1.2rem;
+  padding: 0.75rem;
+  font-size: 1.1rem;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 0.8rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.recipe-button:hover {
+  background-color: #388e3c;
+}
+
+.recipe-button:disabled {
+  background-color: #a5d6a7;
+  cursor: not-allowed;
+}
+
+.recipe-result {
+  margin-top: 2rem;
+  padding: 1.2rem;
+  background-color: #f1f8e9;
+  border-left: 5px solid #4caf50;
+  border-radius: 0.8rem;
+}
+
+.recipe-result-title {
+  font-size: 1.2rem;
+  color: #2e7d32;
+  margin-bottom: 0.5rem;
+}
+
+.recipe-result pre {
+  font-family: 'Courier New', monospace;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  font-size: 1rem;
+  color: #333;
+}
